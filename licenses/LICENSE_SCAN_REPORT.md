@@ -1,24 +1,29 @@
 # Audion Build Licenses Scan Report
 
 - Project: **Audion TC Updater** (`audion-tc-updater`)
-- Run: `20260919T204523Z_audion-tc-updater_3e9eda97`
-- Project root: `E:\Release NEW\Audion TC Updater`
-- Scan root: `E:\Release NEW\Audion TC Updater`
-- Output: `E:\Release NEW\Audion TC Updater\licenses`
-- Status: **FAIL**
-- Components: 0
-- Bundled: 0
+- Run: `20261228T230308Z_audion-tc-updater_2b1cd6ef`
+- Scan root (from the project root): `.`
+- Output (from the project root): `licenses`
+- Status: **PASS**
+- Components: 1
+- Bundled: 1
 - Optional runtime: 0
 
 ## Issues
 
-| Severity | Code | Component/path | Message |
-|---|---|---|---|
-| ERROR | `UNKNOWN_RISKY_FILE` | Start.exe | Unmapped binary file: Start.exe |
+No issues detected.
 
 ## Changes since previous scan
 
-No previous snapshot or no recorded changes.
+| Component | Change | Old | New |
+|---|---|---:|---:|
+| Audion launcher | `NEW_COMPONENT_APPROVED_PROFILE` | - | bundled |
+
+## Licence rules
+
+The project's own code is read as **Apache-2.0** (the licence skeleton of the orchestrator).
+
+Every bundled component is under a licence that asks for its notice and nothing more.
 
 ## Scope
 

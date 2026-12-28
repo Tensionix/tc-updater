@@ -9,11 +9,30 @@ Repeated legal texts are included once and referenced by document ID.
 
 BUNDLED COMPONENTS
 --------------------------------------------------------------------------------
-None detected in the configured scan root.
+1. Audion launcher
+   Version: bundled
+   License: Audion own code
+   Source type: audion-first-party
+   Provider: not recorded
+   Legal documents: L-f9aa24d322c0
+
 OPTIONAL RUNTIME COMPONENTS (NOT BUNDLED IN THE CONFIGURED SCAN ROOT)
 --------------------------------------------------------------------------------
 None registered.
 CONSOLIDATED LEGAL DOCUMENTS
 ================================================================================
 
-No legal documents were captured. Review is required before redistribution.
+[L-f9aa24d322c0] NOTICE-Audion-Launcher.md
+SHA256: f9aa24d322c0d39ff478dbcd0b3df9fa5514a44419e33fde66421029ec02a985
+Components: Audion launcher
+Captured from: audion-launcher-bundled/NOTICE-Audion-Launcher.md
+--------------------------------------------------------------------------------
+# Собственный лаунчер Audion
+
+## Start.exe
+
+Крошечная программа запуска, написанная для сборок Audion: находит рядом с
+собой точку входа проекта и передаёт ей управление. Стороннего кода не
+содержит, лежит в корне большинства проектов флота.
+
+================================================================================

@@ -10,9 +10,8 @@
 
 **Version 1.2.1** · 2026-12-29 · 679 KB
 
-- [Direct download](https://dl.audion.dev/tc-updater/1.2.1/Audion_TC_Updater_v1.2.1_Full.zip) — unmetered, no rate limits
+- [Direct download](https://audion.dev/get/tc-updater/1.2.1/Audion_TC_Updater_v1.2.1_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/tc-updater) — every version and how to install
-- [GitHub release](https://github.com/Tensionix/tc-updater/releases/tag/v1.2.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
@@ -24,10 +23,11 @@ An **Audion** tool, published by [Tensionix](https://github.com/Tensionix).
 <!-- /audion:release -->
 
 
-[Русский](Docs/README_RU.md)
+[English README](Docs/README_EN.md) | [Русский README](Docs/README_RU.md)
 
 **Contents**
 
+- [Quick start for version 1.2.1](#quick-start-for-version-121)
 - [The window](#the-window)
 - [Three files without the window](#three-files-without-the-window)
 - [Which builds are taken](#which-builds-are-taken)
@@ -41,6 +41,16 @@ An **Audion** tool, published by [Tensionix](https://github.com/Tensionix).
 
 Checks, updates and rebuilds Audion TC release builds from scratch - from the outside,
 without going into each one by hand.
+
+## Quick start for version 1.2.1
+
+1. Run `Start.exe`. Select the parent directory containing `Audion TC Audion`, `Audion TC Ultimate` or other builds. To build from scratch, also select the installer folder containing `Setup_En.exe`.
+2. Choose Check in the update section. The check leaves the builds unchanged. If the TC website is unavailable or the catalogue process fails, the result is marked incomplete. Review the log and retry.
+3. Close programs running from the selected builds. Select the updates you need and repeat the check afterwards.
+
+For a TC update, Updater downloads one x64 installer for all selected builds, checks the version and passes the file to each build’s script. This allows an upgrade from TC 11.58 to 11.58.1 even when an older script cannot parse a six-digit release number in the link. Older scripts may require PeaZip or a system installation of 7-Zip. A TC update leaves the original script in place. Build a fresh copy using Setup 3.2.1 to get the updated control panel.
+
+Program counts exclude plugins. Audion contains 33 programs and Ultimate has 48. Setup 3.2.1 installs PeaZip first when selected. Use a separate directory for testing because a successful build replaces its predecessor.
 
 ## The window
 
