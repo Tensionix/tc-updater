@@ -3,19 +3,20 @@
 <!-- audion:release -->
 <p align="center">
   <a href="https://audion.dev/downloads/tc-updater"><img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0b6db8?style=flat-square&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/Tensionix/tc-updater/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tensionix/tc-updater?style=flat-square&label=release&color=e08a63"></a>
+  <a href="https://github.com/Tensionix/tc-updater/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tensionix/tc-updater?style=flat-square&label=release&color=2a7488"></a>
   <a href="https://github.com/Tensionix/tc-updater/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Tensionix/tc-updater/total?style=flat-square&label=downloads&color=5fd08a"></a>
-  <a href="https://github.com/Tensionix/tc-updater/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/tc-updater?style=flat-square&color=5fd08a&logo=apache&logoColor=white&cacheSeconds=3600"></a>
+  <a href="https://github.com/Tensionix/tc-updater/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/tc-updater?style=flat-square&color=5fd08a&cacheSeconds=3600"></a>
 </p>
 
-**Version 1.2.0** · 2026-09-20 · 611 KB
+**Version 1.2.1** · 2026-12-29 · 679 KB
 
-- [Direct download](https://audion.dev/get/tc-updater/1.2.0/Audion_TC_Updater_v1.2.0_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/tc-updater/1.2.1/Audion_TC_Updater_v1.2.1_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/tc-updater) — every version and how to install
+- [GitHub release](https://github.com/Tensionix/tc-updater/releases/tag/v1.2.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: 4ebfc39f5a5fcf06dcfe3b62dc3124f0a836537dd461cb443c1f17f06eb9457d`
+`SHA-256: 4bcc7fe23b51b44cd31529a0c74a994f20008b9f638461541c816120d51063cf`
 
 ---
 
